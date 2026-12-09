@@ -157,7 +157,7 @@
 
 @keyframes rise {
   from {
-    transform: translateY(105%);
+    transform: translateY(130%);
   }
   to {
     transform: none;
@@ -165,7 +165,7 @@
 }
 .rise > span {
   display: inline-block;
-  transform: translateY(105%);
+  transform: translateY(130%);
   animation: rise 1.1s var(--ease-out-expo) forwards;
   animation-delay: var(--d, 0ms);
 }

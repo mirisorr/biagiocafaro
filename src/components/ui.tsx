@@ -30,7 +30,7 @@ export function RiseText({ text, delay = 0, step = 40, className }: { text: stri
   return (
     <span className={cx('block', className)} aria-label={text}>
       {text.split(' ').map((word, w) => (
-        <span key={w} aria-hidden className="rise mr-[0.22em] inline-block overflow-hidden pb-[0.06em] align-top whitespace-nowrap last:mr-0">
+        <span key={w} aria-hidden className="rise mr-[0.22em] -mb-[0.16em] inline-block overflow-hidden pb-[0.22em] align-top whitespace-nowrap last:mr-0">
           {word.split('').map((ch) => {
             const d = delay + idx++ * step
             return (
