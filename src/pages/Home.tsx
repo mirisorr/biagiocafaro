@@ -451,7 +451,7 @@ function Progetti() {
           <article key={p.slug} className="page-enter w-[82vw] shrink-0 snap-start md:w-[44vw] lg:w-[30vw] xl:w-[400px]" style={{ animationDelay: `${i * 50}ms` }}>
             <Link to={p.to} className="group block">
               <div className="relative aspect-[4/5] overflow-hidden" style={{ background: p.color }}>
-                <img src={p.image} alt="" loading="lazy" className="h-full w-full object-cover opacity-90 mix-blend-luminosity transition duration-[1200ms] ease-[var(--ease-out-expo)] group-hover:scale-105 group-hover:opacity-100 group-hover:mix-blend-normal" />
+                {p.image && <img src={p.image} alt="" loading="lazy" className="h-full w-full object-cover opacity-90 mix-blend-luminosity transition duration-[1200ms] ease-[var(--ease-out-expo)] group-hover:scale-105 group-hover:opacity-100 group-hover:mix-blend-normal" />}
                 <div className="absolute inset-x-0 bottom-0 p-5 text-paper" style={{ background: `linear-gradient(to top, ${p.color} 30%, transparent)` }}>
                   <div className="t-label opacity-70">{AREAS[p.area].n} — {AREAS[p.area].short}</div>
                   <div className="mt-3 font-display text-[2.1rem] leading-none">{p.name}</div>

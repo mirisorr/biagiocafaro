@@ -21,6 +21,7 @@ export const NAV = [
   {
     area: 'politica' as Area,
     children: [
+      { label: 'Direzione Campania / Luca Cascone', to: '/strategia-politica/#cascone' },
       { label: 'Ascea Futura / Stefano Sansone', to: '/strategia-politica/ascea-futura-stefano-sansone/' },
       { label: 'SuPer Positano / Gabriella Guida', to: '/strategia-politica/super-positano-gabriella-guida/' },
     ],
@@ -40,7 +41,8 @@ export type Project = {
   name: string
   area: Area
   to: string
-  image: string
+  /* Optional: without an image the card shows only its colour (placeholder) */
+  image?: string
   color: string
   kicker: string
   role: string
@@ -84,6 +86,50 @@ export const PROJECTS: Project[] = [
     role: 'Consulenza strategica · poi Qcore',
     year: '2022 — 2024',
     text: "Crescita del fatturato del 300% e l'e-commerce tra le prime 50 farmacie online italiane secondo Ecommerce Italia.",
+  },
+  {
+    slug: 'confartigianato',
+    name: 'Confartigianato Salerno',
+    area: 'impresa',
+    to: '/imprese/consulenza-sviluppo-impresa/#confartigianato',
+    color: 'var(--color-ink-3)',
+    kicker: 'Innovation Manager e sviluppo di progetti imprenditoriali',
+    role: 'Consulenza · Innovation Manager',
+    year: '2020 — 2021',
+    text: "L'affiancamento delle imprese tra obiettivi aziendali, strumenti digitali e possibilità concrete di sviluppo.",
+  },
+  {
+    slug: 'nola-ferramenta',
+    name: 'Nola Ferramenta',
+    area: 'impresa',
+    to: '/imprese/consulenza-sviluppo-impresa/#nola',
+    color: 'var(--color-ink-3)',
+    kicker: 'Strategia e-commerce',
+    role: 'Consulenza strategica · e-commerce',
+    year: '2020 — 2021',
+    text: 'Una strategia e-commerce avviata poco prima del Covid e rivista rapidamente per rispondere a un mercato profondamente cambiato.',
+  },
+  {
+    slug: 'in-reception',
+    name: 'In Reception',
+    area: 'impresa',
+    to: '/imprese/consulenza-sviluppo-impresa/#in-reception',
+    color: 'var(--color-ink-3)',
+    kicker: "Innovazione digitale e servizi per l'ospitalità",
+    role: 'Strategia di lancio · posizionamento digitale',
+    year: '2016 — 2017',
+    text: 'Il lancio di un software gestionale per strutture ricettive: oltre 12.500 sessioni mensili dalla ricerca organica.',
+  },
+  {
+    slug: 'luca-cascone',
+    name: 'Luca Cascone',
+    area: 'politica',
+    to: '/strategia-politica/#cascone',
+    color: 'var(--color-ink)',
+    kicker: '#DirezioneCampania',
+    role: 'Project manager · in Alab Agency',
+    year: '2018 — 2020',
+    text: 'La comunicazione politico-istituzionale di un consigliere regionale della Campania, fino alla riconferma alle regionali 2020.',
   },
   {
     slug: 'ascea-futura',
