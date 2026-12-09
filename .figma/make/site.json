@@ -1,0 +1,10 @@
+{
+  "description": "Discover Biagio Cafaro’s work in business strategy, political campaigns and territorial marketing through real projects, professional experience and contact options.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
