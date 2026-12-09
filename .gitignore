@@ -5,3 +5,6 @@ dist/
 .env.*
 !.env.example
 coverage/
+
+# Documenti di lavoro, da non pubblicare
+testi completi/
