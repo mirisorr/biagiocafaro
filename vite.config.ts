@@ -28,6 +28,7 @@ react(),
       figmaReactRefreshBoundaryFallback(),
       figmaMakeKitPlugin({ storiesGlob: '/src/**/*.stories.{ts,tsx,js,jsx}' }),
       figmaLinkedPackageSourcemaps(),
+      publicPathsWithBase(),
     ],
     resolve: {
       alias: {
@@ -601,6 +602,24 @@ function figmaPublicDirSync(): Plugin {
         } catch {}
         next()
       })
+    },
+  }
+}
+
+/* GitHub Pages serves the site from a sub-folder (e.g. /biagiocafaro/).
+   Images in /public are referenced as '/images/...' in the source: when the
+   base is not '/', prefix them at build time so the source stays unchanged. */
+function publicPathsWithBase(): Plugin {
+  let base = '/'
+  return {
+    name: 'public-paths-with-base',
+    configResolved(config) {
+      base = config.base
+    },
+    transform(code, id) {
+      if (base === '/' || !/\/src\/.*\.[jt]sx?$/.test(id)) return null
+      const out = code.replace(/(['"`])\/images\//g, `$1${base}images/`)
+      return out === code ? null : { code: out, map: null }
     },
   }
 }
