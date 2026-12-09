@@ -148,11 +148,11 @@ function AreaImpresa() {
 
           <div className="col-span-4 md:col-span-8 lg:col-span-6 lg:col-start-7">
             <div className="relative pb-20 md:pb-28">
-              <Figure src="/images/elaion.jpg" alt="Ambienti in pietra di un antico frantoio recuperato" caption="Elaion — immagine di riferimento" className="aspect-[4/3] w-full md:w-[86%]" />
+              <Figure src="/images/elaion.jpg" alt="Ambienti in pietra di un antico frantoio recuperato" caption="Elaion" className="aspect-[4/3] w-full md:w-[86%]" />
               <Figure
                 src="/images/qcore-team.jpg"
                 alt="Il team al lavoro in studio"
-                caption="Qcore — immagine di riferimento"
+                caption="Qcore"
                 className="absolute right-0 bottom-0 aspect-[4/3] w-[52%] border-[6px] border-paper md:w-[46%] md:border-8"
               />
             </div>
@@ -350,7 +350,7 @@ function AreaTerritori() {
       </div>
 
       <div className="mt-12 md:mt-16 md:px-10 xl:px-14">
-        <Figure src="/images/velia.jpg" alt="Elea-Velia, Porta Rosa e il paesaggio archeologico" caption="Elea-Velia — immagine di riferimento" className="mx-auto aspect-[4/3] max-w-[1328px] md:aspect-[21/9] [&_figcaption]:px-5 md:[&_figcaption]:px-0" />
+        <Figure src="/images/velia.jpg" alt="Elea-Velia, Porta Rosa e il paesaggio archeologico" caption="Elea-Velia" className="mx-auto aspect-[4/3] max-w-[1328px] md:aspect-[21/9] [&_figcaption]:px-5 md:[&_figcaption]:px-0" />
       </div>
 
       <div className="shell grid-12 mt-16 gap-y-12 md:mt-24">
