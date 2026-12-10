@@ -411,9 +411,8 @@ function Progetti() {
       <div className="shell">
         <div className="grid-12 items-end gap-y-8">
           <div className="col-span-4 md:col-span-5 lg:col-span-6">
-            <Label className="text-stone">Selezione trasversale</Label>
             <Reveal>
-              <h2 className="t-h2 mt-6">Progetti ed esperienze</h2>
+              <h2 className="t-h2">Progetti ed esperienze</h2>
             </Reveal>
             <p className="t-body mt-5 max-w-md text-ink-3">Una selezione di lavori dalle tre aree, con il ruolo effettivamente svolto in ciascuno di essi.</p>
           </div>
