@@ -38,7 +38,7 @@ export default function Positano() {
           <div className="mt-16 grid gap-8 border-t border-ink pt-10 sm:grid-cols-2">
             <Reveal>
               <div className="font-display text-[clamp(4rem,8vw,7rem)] leading-none">16</div>
-              <p className="mt-2 text-sm text-stone">anni di un'amministrazione consolidata alla guida del Comune</p>
+              <p className="mt-2 text-sm text-stone">anni di continuità amministrativa da interrompere</p>
             </Reveal>
             <Reveal delay={100}>
               <div className="font-display text-[clamp(4rem,8vw,7rem)] leading-none text-signal">6</div>

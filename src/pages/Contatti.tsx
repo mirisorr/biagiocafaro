@@ -53,16 +53,15 @@ export default function Contatti() {
     <section className="pt-32 pb-24 md:pt-44 md:pb-36">
       <div className="shell">
         <Label className="text-stone">Contatti</Label>
-        <h1 className="t-display mt-10 text-[clamp(3.4rem,10vw,9.5rem)]" aria-label="Raccontami il progetto">
-          <RiseText text="Raccontami" step={35} />
-          <RiseText text="il progetto" delay={350} step={35} className="md:pl-[12%]" />
+        <h1 className="t-display mt-10 text-[clamp(3.4rem,10vw,9.5rem)]" aria-label="Parliamone">
+          <RiseText text="Parliamone" step={35} />
         </h1>
 
         <div className="grid-12 mt-16 gap-y-16 md:mt-24">
           <aside className="col-span-4 md:col-span-8 lg:col-span-4">
             <Reveal>
-              <p className="t-lead">Non serve avere già tutto chiaro.</p>
-              <p className="t-body mt-4 text-ink-3">Serve capire da dove parti, cosa vuoi costruire e quale problema vuoi risolvere. Compila il modulo e ti risponderò appena possibile.</p>
+              <p className="t-lead">Capiamo il contesto, gli obiettivi da raggiungere e le sfide da affrontare.</p>
+              <p className="t-body mt-4 text-ink-3">Confrontiamoci per valutare una possibile collaborazione.</p>
             </Reveal>
             <Reveal delay={100} className="mt-12 border-t border-ink pt-6">
               <p className="text-sm text-stone">Per progetti, collaborazioni o richieste specifiche puoi scrivere anche direttamente via email.</p>

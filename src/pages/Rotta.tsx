@@ -6,6 +6,7 @@ const ROUTE = [
   { name: 'Focea', note: 'Associazione internazionale' },
   { name: 'Aleria', note: 'Associazione internazionale' },
   { name: 'Saronikos', note: 'Associazione internazionale' },
+  { name: "L'Escala", note: 'Associazione internazionale' },
   { name: 'Marsiglia', note: 'Relazioni in sviluppo' },
 ]
 
@@ -25,7 +26,7 @@ export default function Rotta() {
           </Reveal>
           <Reveal delay={100} className="col-span-4 md:col-span-6 md:col-start-3 lg:col-span-4 lg:col-start-9 lg:pt-3">
             <Prose>
-              <p>Il progetto ha portato alla nascita di un'associazione internazionale con realtà legate a Focea, Aleria, Saronikos e allo sviluppo di relazioni con Marsiglia e altri luoghi della rotta focea.</p>
+              <p>Il progetto ha portato alla nascita di un'associazione internazionale con realtà legate a Focea, Aleria, Saronikos, L'Escala e allo sviluppo di relazioni con Marsiglia e altri luoghi della rotta focea.</p>
             </Prose>
           </Reveal>
         </div>
@@ -33,15 +34,15 @@ export default function Rotta() {
         {/* The route */}
         <div className="shell mt-20">
           <Label className="text-stone">La rotta</Label>
-          <ol className="relative mt-10 grid gap-10 md:grid-cols-5 md:gap-4">
-            <span aria-hidden className="absolute top-[7px] right-0 left-0 hidden border-t border-dashed border-focei/50 md:block" />
-            <span aria-hidden className="absolute top-0 bottom-0 left-[7px] border-l border-dashed border-focei/50 md:hidden" />
+          <ol className="relative mt-10 grid gap-10 xl:grid-cols-6 xl:gap-4">
+            <span aria-hidden className="absolute top-[7px] right-0 left-0 hidden border-t border-dashed border-focei/50 xl:block" />
+            <span aria-hidden className="absolute top-0 bottom-0 left-[7px] border-l border-dashed border-focei/50 xl:hidden" />
             {ROUTE.map((r, i) => (
-              <Reveal as="li" key={r.name} delay={i * 90} className="relative pl-10 md:pl-0">
+              <Reveal as="li" key={r.name} delay={i * 90} className="relative pl-10 xl:pl-0">
                 <span className={`absolute top-0 left-0 block h-3.5 w-3.5 ${r.home ? 'bg-signal' : 'border-2 border-focei bg-paper'}`} />
-                <div className="md:pt-10">
+                <div className="xl:pt-10">
                   <span className="text-xs text-stone">0{i + 1}</span>
-                  <p className="mt-2 font-display text-3xl leading-none md:text-[2.2rem]">{r.name}</p>
+                  <p className="mt-2 font-display text-3xl leading-none xl:text-[2.2rem]">{r.name}</p>
                   <p className="t-label mt-3 text-stone">{r.note}</p>
                 </div>
               </Reveal>
@@ -127,7 +128,7 @@ export default function Rotta() {
               items={[
                 ['Ambito', 'Marketing territoriale e culturale'],
                 ['Territori coinvolti', 'Ascea, Elea-Velia, Cilento, Mediterraneo'],
-                ['Relazioni internazionali', 'Focea, Aleria, Saronikos, Marsiglia'],
+                ['Relazioni internazionali', "Focea, Aleria, Saronikos, L'Escala, Marsiglia"],
                 ['Eventi', 'Maschio Angioino di Napoli, Fondazione Alario'],
                 ['Partner e interlocutori', 'Comune di Napoli, Parco Archeologico di Paestum e Velia, realtà della rotta focea'],
                 ['Ruolo Qcore', 'Comunicazione, grafica, eventi, logistica, contenuti e coordinamento operativo'],

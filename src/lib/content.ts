@@ -164,7 +164,7 @@ export const PROJECTS: Project[] = [
     color: 'var(--color-focei)',
     kicker: 'Identità culturale e relazioni nel Mediterraneo',
     role: 'Progetto con Qcore',
-    text: "Dalla storia dell'antica Elea-Velia a una rete internazionale con Focea, Aleria, Saronikos e Marsiglia.",
+    text: "Dalla storia dell'antica Elea-Velia a una rete internazionale con Focea, Aleria, Saronikos, L'Escala e Marsiglia.",
   },
   {
     slug: 'pisciotta',

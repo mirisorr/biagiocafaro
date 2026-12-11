@@ -152,7 +152,6 @@ export default function Elaion() {
             <Figure src="/images/elaion.jpg" alt="Ambienti" className="w-[78vw] shrink-0 snap-start md:w-[40vw] [&>div]:aspect-[4/5]" />
             <Figure src="/images/elaion-spa.jpg" alt="Suite SPA" className="w-[78vw] shrink-0 snap-start md:w-[40vw] [&>div]:aspect-[4/5]" />
             <Placeholder label="Esterni — fotografia della struttura" className="aspect-[4/5] w-[78vw] shrink-0 snap-start md:w-[40vw]" />
-            <Placeholder label="Dettagli del frantoio" className="aspect-[4/5] w-[78vw] shrink-0 snap-start md:w-[40vw]" />
           </div>
           <a href="#" className="group mt-12 inline-flex items-center gap-3 text-sm text-stone hover:text-ink">
             Il sito di Elaion <Arrow dir="up-right" className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />

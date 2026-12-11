@@ -29,7 +29,7 @@ export default function ChiSono() {
               <p className="t-h3 mt-8 text-stone">Dal racconto dei luoghi alla strategia.</p>
             </Reveal>
             <Reveal delay={550} className="mt-16 max-w-xl">
-              <p className="t-lead">Mi chiamo Biagio Cafaro e lavoro tra marketing, territorio, politica e impresa.</p>
+              <p className="t-lead">Mi chiamo Biagio Cafaro e lavoro tra marketing, imprese, territorio e politica.</p>
             </Reveal>
           </div>
           {/* Slot for an authentic personal photograph */}

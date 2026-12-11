@@ -139,12 +139,12 @@ export default function Qcore() {
           </div>
           <div className="mt-12 grid gap-4 md:grid-cols-12">
             {[
-              { name: 'Cilento Horizon', img: '/images/cilento-horizon.jpg', to: '/marketing-territoriale/cilento-horizon/', span: 'md:col-span-7 aspect-[16/10]' },
-              { name: 'Pisciotta Borgo Vivo', img: '/images/pisciotta.jpg', to: '/marketing-territoriale/pisciotta-borgo-vivo/', span: 'md:col-span-5 aspect-[16/10] md:aspect-auto' },
-              { name: 'La Rotta dei Focei', img: '/images/velia.jpg', to: '/marketing-territoriale/rotta-dei-focei/', span: 'md:col-span-4 aspect-[4/3]' },
-              { name: 'Approdo Resort', span: 'md:col-span-4 aspect-[4/3]' },
-              { name: 'Perla Detersivi', span: 'md:col-span-4 aspect-[4/3]' },
-            ].map((g, i) => (
+              { name: 'Approdo Resort & Thalasso Spa', scope: 'Ospitalità e marketing continuativo', span: 'md:col-span-7 aspect-[16/10]' },
+              { name: 'Perla Detersivi', scope: 'Branding e comunicazione GDO', span: 'md:col-span-5 aspect-[16/10] md:aspect-auto' },
+              { name: 'Realizzazioni La Bottega', scope: 'Impresa B2B e allestimenti', span: 'md:col-span-4 aspect-[4/3] md:aspect-[4/5] lg:aspect-[4/3]' },
+              { name: 'Maiora S.p.A. SB / Cilento Shopping Park', scope: 'Distribuzione e centri commerciali', span: 'md:col-span-4 aspect-[4/3] md:aspect-[4/5] lg:aspect-[4/3]' },
+              { name: 'Comune di Ascea', scope: 'Comunicazione istituzionale', span: 'md:col-span-4 aspect-[4/3] md:aspect-[4/5] lg:aspect-[4/3]' },
+            ].map((g: { name: string; scope: string; span: string; img?: string; to?: string }, i) => (
               <Reveal key={g.name} delay={i * 60} className={cx('relative overflow-hidden', g.span)}>
                 {g.img && g.to ? (
                   <Link to={g.to} className="group absolute inset-0 block">
@@ -156,7 +156,10 @@ export default function Qcore() {
                 ) : (
                   <div className="absolute inset-0 flex flex-col justify-between bg-ink-2 p-5">
                     <span className="t-label text-paper/35">Materiale da inserire</span>
-                    <span className="font-display text-2xl text-paper/80">{g.name}</span>
+                    <span>
+                      <span className="block font-display text-2xl text-paper/80">{g.name}</span>
+                      <span className="mt-2 block text-sm text-paper/50">{g.scope}</span>
+                    </span>
                   </div>
                 )}
               </Reveal>
