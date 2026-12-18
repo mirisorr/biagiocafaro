@@ -66,7 +66,7 @@ export default function Imprese() {
       {/* Qcore */}
       <section className="pb-24 md:pb-36">
         <div className="grid items-end gap-y-10 lg:grid-cols-12 lg:gap-x-6">
-          <Figure src="/images/qcore-team.jpg" alt="Il team Qcore al lavoro" caption="Qcore, il team — immagine di riferimento" className="aspect-[4/3] lg:col-span-7 [&_figcaption]:px-5 md:[&_figcaption]:px-10 lg:[&_figcaption]:px-14" />
+          <Figure src="/images/qcore-team.jpg" alt="Il team Qcore al lavoro" className="aspect-[4/3] lg:col-span-7" />
           <div className="shell lg:col-span-5 lg:max-w-none lg:pr-14 lg:pl-6">
             <Label n="A" className="text-stone">
               Impresa propria · dal 2022
@@ -115,11 +115,6 @@ export default function Imprese() {
           </div>
           <div className="col-span-4 grid grid-cols-5 gap-4 md:col-span-8 lg:col-span-6 lg:col-start-7">
             <Figure src="/images/elaion.jpg" alt="Ambienti del frantoio recuperato" className="col-span-5 aspect-[3/2]" />
-            <Figure src="/images/elaion-spa.jpg" alt="Suite SPA in pietra" className="col-span-2 aspect-[4/5]" />
-            <div className="col-span-3 flex flex-col justify-end border-t border-paper/25 pt-4">
-              <span className="t-label text-paper/50">Elea-Velia</span>
-              <p className="mt-3 text-sm leading-relaxed text-paper/75">Il nome e il concept partono dal rapporto con il territorio dell'antica Elea e dalla memoria dell'edificio, un antico frantoio.</p>
-            </div>
           </div>
         </div>
       </section>
@@ -127,7 +122,7 @@ export default function Imprese() {
       {/* Consulenza */}
       <section className="bg-paper-2 py-24 md:py-36">
         <div className="shell grid-12 gap-y-12">
-          <Figure src="/images/consulenza.jpg" alt="Lavoro di consulenza strategica su documenti e analisi" caption="Consulenza — immagine di riferimento" className="col-span-4 aspect-[4/3] md:col-span-8 lg:col-span-6" />
+          <Figure src="/images/consulenza.jpg" alt="Lavoro di consulenza strategica su documenti e analisi" className="col-span-4 aspect-[4/3] md:col-span-8 lg:col-span-6" />
           <div className="col-span-4 md:col-span-8 lg:col-span-5 lg:col-start-8">
             <Label n="C" className="text-stone">
               Al fianco delle aziende

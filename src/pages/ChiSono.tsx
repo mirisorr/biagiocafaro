@@ -32,18 +32,8 @@ export default function ChiSono() {
               <p className="t-lead">Mi chiamo Biagio Cafaro e lavoro tra marketing, imprese, territorio e politica.</p>
             </Reveal>
           </div>
-          {/* Slot for an authentic personal photograph */}
           <Reveal delay={300} className="col-span-4 md:col-span-5 md:col-start-4 lg:col-span-4 lg:col-start-9">
-            <div className="relative aspect-[4/5] overflow-hidden bg-ink text-paper">
-              <span className="t-display absolute -right-4 -bottom-6 text-[14rem] leading-none text-paper/[0.06]">BC</span>
-              <div className="absolute inset-0 flex flex-col justify-between p-6">
-                <span className="t-label text-paper/50">Fotografia personale autentica</span>
-                <span className="font-display text-2xl leading-tight">
-                  Biagio Cafaro
-                  <span className="block text-base text-paper/50">Marketing Manager</span>
-                </span>
-              </div>
-            </div>
+            <Figure src="/images/biagio-cafaro-tagliata2-1.jpg" alt="Biagio Cafaro, ritratto a braccia conserte" className="aspect-square" />
           </Reveal>
         </div>
       </section>
@@ -57,7 +47,7 @@ export default function ChiSono() {
           </Step>
           <Reveal className="grid gap-4 pb-10 md:grid-cols-[14rem_1fr] md:gap-10">
             <span />
-            <Figure src="/images/scrivania.jpg" alt="Libri, giornali e appunti su una scrivania" caption="Tra filosofia e giornalismo — immagine di riferimento" className="max-w-2xl [&>div]:aspect-[16/10]" />
+            <Figure src="/images/vista-pisciotta.jpg" alt="Vista sul mare del Cilento da Pisciotta, tra i rami degli ulivi" className="max-w-2xl [&>div]:aspect-[16/10]" />
           </Reveal>
           <Step label="Giornalismo">
             <p>Sono partito dal giornalismo, raccontando territori, comunità e cambiamenti. Ho lavorato come responsabile editoriale.</p>

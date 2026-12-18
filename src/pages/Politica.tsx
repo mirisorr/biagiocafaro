@@ -41,7 +41,7 @@ export default function Politica() {
       </section>
 
       {/* I — Cascone */}
-      <section id="cascone" className="scroll-mt-16 bg-ink py-24 text-paper md:py-32">
+      <section id="cascone" className="scroll-mt-16 bg-[#0e213e] py-24 text-paper md:py-32">
         <div className="shell grid-12 gap-y-10">
           <div className="col-span-4 md:col-span-8 lg:col-span-4">
             <div className="font-display text-[8rem] leading-none text-paper/10 md:text-[11rem]">I</div>
@@ -73,17 +73,17 @@ export default function Politica() {
       </section>
 
       {/* II — Ascea */}
-      <section className="bg-ascea py-24 text-paper md:py-32">
+      <section className="bg-[#007ab3] py-24 text-paper md:py-32">
         <div className="shell grid-12 gap-y-10">
           <div className="col-span-4 md:col-span-8 lg:col-span-6">
             <div className="font-display text-[8rem] leading-none text-paper/15 md:text-[11rem]">II</div>
             <Reveal>
               <p className="t-display mt-6 text-[clamp(2.6rem,6vw,5.5rem)]">
-                Sicura.
+                Sicura<span className="text-[#e3ea47]">.</span>
                 <br />
-                Smart.
+                Smart<span className="text-[#e3ea47]">.</span>
                 <br />
-                Sostenibile.
+                Sostenibile<span className="text-[#e3ea47]">.</span>
               </p>
             </Reveal>
           </div>
@@ -104,18 +104,18 @@ export default function Politica() {
       </section>
 
       {/* III — Positano */}
-      <section className="bg-positano py-24 text-ink md:py-32">
+      <section className="bg-[#d50b51] py-24 text-paper md:py-32">
         <div className="shell grid-12 gap-y-10">
           <div className="col-span-4 md:col-span-8 lg:col-span-5 lg:pt-40">
-            <div className="font-display text-[8rem] leading-none text-ink/15 md:text-[11rem]">III</div>
-            <Label className="mt-4 text-ink/60">2026 · Strategia elettorale e comunicazione politica</Label>
+            <div className="font-display text-[8rem] leading-none text-paper/15 md:text-[11rem]">III</div>
+            <Label className="mt-4 text-paper/60">2026 · Strategia elettorale e comunicazione politica</Label>
             <h2 className="t-h3 mt-6">SuPer Positano / Gabriella Guida</h2>
-            <Prose className="mt-6 text-ink/80">
+            <Prose className="mt-6 text-paper/75">
               <p>Con SuPer Positano ho seguito la strategia e la comunicazione della campagna elettorale di Gabriella Guida, nata dalla volontà di costruire un'alternativa politica a un'amministrazione alla guida del Comune da sedici anni, dando spazio a una nuova generazione di protagonisti.</p>
               <p>Il lavoro si è concentrato sulla vivibilità del paese, il rapporto con la comunità e una nuova visione del futuro di Positano. Un percorso concluso con la vittoria alle elezioni comunali del 2026.</p>
             </Prose>
             <div className="mt-10">
-              <Cta to="/strategia-politica/super-positano-gabriella-guida/" variant="solid">
+              <Cta to="/strategia-politica/super-positano-gabriella-guida/" variant="light">
                 Scopri il progetto SuPer Positano
               </Cta>
             </div>
