@@ -21,25 +21,15 @@ export default function Home() {
 function Hero() {
   return (
     <section className="relative flex min-h-[100svh] flex-col overflow-hidden pt-28 md:pt-32">
-      {/* faint construction grid */}
-      <div aria-hidden className="pointer-events-none absolute inset-0 hidden md:block">
-        <div className="shell grid-12 h-full">
-          {Array.from({ length: 12 }).map((_, i) => (
-            <div key={i} className={cx('h-full border-l border-ink/[0.06]', i > 7 && 'hidden lg:block')} />
-          ))}
-        </div>
-      </div>
-
       <div className="shell relative flex flex-1 flex-col">
         <div className="t-label flex items-center justify-between text-stone">
           <span className="flex items-center gap-3">
             <Mark /> Marketing Manager
           </span>
-          <span className="hidden md:block">Imprese — Politica — Territori</span>
           <span>Cilento, IT</span>
         </div>
 
-        <h1 className="t-display mt-[9vh] text-[23vw] uppercase md:mt-[7vh] md:text-[17vw] xl:text-[15.5rem]">
+        <h1 className="t-display mt-[9vh] text-[23vw] uppercase md:mt-[7vh] md:text-[17vw] xl:text-[min(15.5rem,17vw)]">
           <RiseText text="Biagio" delay={150} step={55} />
           <span className="flex items-end gap-[3vw] md:pl-[22%]">
             <RiseText text="Cafaro" delay={420} step={55} />

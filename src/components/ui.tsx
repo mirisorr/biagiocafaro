@@ -77,8 +77,7 @@ export function Figure({
         />
       </div>
       {caption && (
-        <figcaption className="t-label mt-3 flex items-center gap-2 text-stone">
-          <span className="h-px w-5 bg-current" />
+        <figcaption className="mt-3 text-[0.8125rem] leading-snug text-stone">
           {caption}
         </figcaption>
       )}
@@ -150,9 +149,8 @@ export function Cta({
 /* ---------- Labels & headings ---------- */
 export function Label({ children, className, n }: { children: ReactNode; className?: string; n?: string }) {
   return (
-    <div className={cx('t-label flex items-center gap-3', className)}>
-      {n && <span className="text-signal">{n}</span>}
-      {n && <span className="h-px w-6 bg-current opacity-40" />}
+    <div className={cx('t-label flex items-center gap-2.5', className)}>
+      {n && <Mark className="shrink-0" />}
       <span>{children}</span>
     </div>
   )
@@ -259,10 +257,6 @@ export function Placeholder({ label, className, tone = 'paper' }: { label: strin
         className,
       )}
     >
-      <svg className="absolute inset-0 h-full w-full opacity-[.35]" aria-hidden>
-        <line x1="0" y1="0" x2="100%" y2="100%" stroke="currentColor" strokeWidth="0.5" />
-        <line x1="100%" y1="0" x2="0" y2="100%" stroke="currentColor" strokeWidth="0.5" />
-      </svg>
       <span className="t-label relative">{label}</span>
     </div>
   )
