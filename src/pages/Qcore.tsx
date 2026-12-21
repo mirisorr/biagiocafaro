@@ -34,7 +34,7 @@ export default function Qcore() {
           </div>
         </div>
         <div className="mt-14 md:mt-20 md:px-10 xl:px-14">
-          <Figure src="/images/qcore-team.jpg" alt="Il team Qcore in studio" caption="Il team al lavoro — immagine di riferimento" className="mx-auto aspect-[4/3] max-w-[1328px] md:aspect-[2/1] [&_figcaption]:px-5 md:[&_figcaption]:px-0" />
+          <Figure src="/images/qcore-team.jpg" alt="Il team Qcore in studio" className="mx-auto aspect-[4/3] max-w-[1328px] md:aspect-[2/1] [&_figcaption]:px-5 md:[&_figcaption]:px-0" />
         </div>
       </section>
 
@@ -139,12 +139,12 @@ export default function Qcore() {
           </div>
           <div className="mt-12 grid gap-4 md:grid-cols-12">
             {[
-              { name: 'Approdo Resort & Thalasso Spa', scope: 'Ospitalità e marketing continuativo', span: 'md:col-span-7 aspect-[16/10]' },
-              { name: 'Perla Detersivi', scope: 'Branding e comunicazione GDO', span: 'md:col-span-5 aspect-[16/10] md:aspect-auto' },
+              { name: 'Approdo Resort & Thalasso Spa', scope: 'Ospitalità e marketing continuativo', span: 'md:col-span-7 aspect-[16/10]', img: '/images/approdoresort_thalasso_spa.webp', alt: 'Terrazza con lettini affacciata sul mare di Approdo Resort' },
+              { name: 'Perla Detersivi', scope: 'Branding e comunicazione GDO', span: 'md:col-span-5 aspect-[16/10] md:aspect-auto', img: '/images/perla_detersivi.webp', alt: 'Logo Perla e mascotte su sfondo blu' },
               { name: 'Realizzazioni La Bottega', scope: 'Impresa B2B e allestimenti', span: 'md:col-span-4 aspect-[4/3] md:aspect-[4/5] lg:aspect-[4/3]' },
               { name: 'Maiora S.p.A. SB / Cilento Shopping Park', scope: 'Distribuzione e centri commerciali', span: 'md:col-span-4 aspect-[4/3] md:aspect-[4/5] lg:aspect-[4/3]' },
               { name: 'Comune di Ascea', scope: 'Comunicazione istituzionale', span: 'md:col-span-4 aspect-[4/3] md:aspect-[4/5] lg:aspect-[4/3]' },
-            ].map((g: { name: string; scope: string; span: string; img?: string; to?: string }, i) => (
+            ].map((g: { name: string; scope: string; span: string; img?: string; alt?: string; to?: string }, i) => (
               <Reveal key={g.name} delay={i * 60} className={cx('relative overflow-hidden', g.span)}>
                 {g.img && g.to ? (
                   <Link to={g.to} className="group absolute inset-0 block">
@@ -153,6 +153,14 @@ export default function Qcore() {
                       {g.name} <Arrow className="text-signal transition-transform group-hover:translate-x-1" />
                     </span>
                   </Link>
+                ) : g.img ? (
+                  <div className="absolute inset-0">
+                    <img src={g.img} alt={g.alt ?? ''} loading="lazy" className="h-full w-full object-cover" />
+                    <span className="absolute inset-x-0 bottom-0 block bg-gradient-to-t from-ink/80 to-transparent p-5">
+                      <span className="block font-display text-2xl">{g.name}</span>
+                      <span className="mt-2 block text-sm text-paper/70">{g.scope}</span>
+                    </span>
+                  </div>
                 ) : (
                   <div className="absolute inset-0 flex flex-col justify-between bg-ink-2 p-5">
                     <span className="t-label text-paper/35">Materiale da inserire</span>

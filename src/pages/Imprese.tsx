@@ -122,7 +122,7 @@ export default function Imprese() {
       {/* Consulenza */}
       <section className="bg-paper-2 py-24 md:py-36">
         <div className="shell grid-12 gap-y-12">
-          <Figure src="/images/consulenza.jpg" alt="Lavoro di consulenza strategica su documenti e analisi" className="col-span-4 aspect-[4/3] md:col-span-8 lg:col-span-6" />
+          <Figure src="/images/consulenza.jpg" alt="Analisi di un grafico durante una riunione di consulenza" className="col-span-4 aspect-[4/3] md:col-span-8 lg:col-span-6" />
           <div className="col-span-4 md:col-span-8 lg:col-span-5 lg:col-start-8">
             <Label n="C" className="text-stone">
               Al fianco delle aziende

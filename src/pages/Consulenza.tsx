@@ -22,7 +22,7 @@ export default function Consulenza() {
 
       <section className="pb-24 md:pb-36">
         <div className="shell grid-12 gap-y-12">
-          <Figure src="/images/consulenza.jpg" alt="Lavoro di consulenza" caption="Al lavoro con le aziende — immagine di riferimento" className="col-span-4 md:col-span-8 lg:col-span-7 [&>div]:aspect-[16/11]" />
+          <Figure src="/images/consulenza.jpg" alt="Analisi di un grafico durante una riunione di consulenza" className="col-span-4 md:col-span-8 lg:col-span-7 [&>div]:aspect-[16/11]" />
           <div className="col-span-4 md:col-span-8 lg:col-span-4 lg:col-start-9">
             <Prose>
               <p>Negli anni ho affiancato aziende e organizzazioni in momenti differenti del loro percorso, lavorando sulla strategia, sul posizionamento, sullo sviluppo di progetti digitali e, in alcuni casi, sull'organizzazione delle attività necessarie a realizzarli.</p>

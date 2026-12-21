@@ -138,12 +138,11 @@ function AreaImpresa() {
 
           <div className="col-span-4 md:col-span-8 lg:col-span-6 lg:col-start-7">
             <div className="relative pb-20 md:pb-28">
-              <Figure src="/images/elaion.jpg" alt="Ambienti in pietra di un antico frantoio recuperato" caption="Elaion" className="aspect-[4/3] w-full md:w-[86%]" />
+              <Figure src="/images/elaion.jpg" alt="Ambienti in pietra di un antico frantoio recuperato" className="aspect-[4/3] w-full md:w-[86%]" />
               <Figure
                 src="/images/qcore-team.jpg"
                 alt="Il team al lavoro in studio"
-                caption="Qcore"
-                className="absolute right-0 bottom-0 aspect-[4/3] w-[52%] border-[6px] border-paper md:w-[46%] md:border-8"
+                className="absolute right-0 bottom-0 -ml-[6px] aspect-[4/3] w-[52%] border-[6px] border-paper md:-ml-2 md:w-[46%] md:border-8"
               />
             </div>
           </div>
@@ -442,7 +441,7 @@ function Progetti() {
               <div className="relative aspect-[4/5] overflow-hidden" style={{ background: p.color }}>
                 {p.image && <img src={p.image} alt="" loading="lazy" className="h-full w-full object-cover opacity-90 mix-blend-luminosity transition duration-[1200ms] ease-[var(--ease-out-expo)] group-hover:scale-105 group-hover:opacity-100 group-hover:mix-blend-normal" />}
                 <div className="absolute inset-x-0 bottom-0 p-5 text-paper" style={{ background: `linear-gradient(to top, ${p.color} 30%, transparent)` }}>
-                  <div className="t-label opacity-70">{AREAS[p.area].n} — {AREAS[p.area].short}</div>
+                  <div className="t-label opacity-70">{AREAS[p.area].short}</div>
                   <div className="mt-3 font-display text-[2.1rem] leading-none">{p.name}</div>
                   <div className="mt-2 text-sm opacity-80">{p.kicker}</div>
                 </div>
