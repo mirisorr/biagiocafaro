@@ -176,7 +176,7 @@ export default function Qcore() {
         </div>
       </section>
 
-      <div className="shell lg:grid lg:grid-cols-12 lg:gap-6">
+      <div className="shell mt-24 md:mt-36 lg:grid lg:grid-cols-12 lg:gap-6">
         <div className="lg:col-span-8 lg:col-start-5">
           <Chapter id="evoluzione" n="04" title="Un'impresa che continua a evolversi">
             <Prose>
